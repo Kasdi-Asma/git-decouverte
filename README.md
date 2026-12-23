@@ -1,2 +1,2 @@
 J'apprends Git et GitHub
-Mon objectif : devenir developpeuse web
+Mon objectif : devenir data analyst
